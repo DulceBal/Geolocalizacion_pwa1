@@ -2,7 +2,7 @@
    Service Worker — caché del cascarón + librería Leaflet
    ============================================================ */
 
-const CACHE_NAME = 'geopwa-v4';
+const CACHE_NAME = 'geopwa-v5';
 const LIB_CACHE  = 'geopwa-lib';
 const ASSETS = [
   './',
